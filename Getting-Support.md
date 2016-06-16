@@ -17,4 +17,4 @@ When reporting an issue, please provide the following information to get the iss
 * Version of SDC tool used
 * Other software installed
 
-[Report your issue now](https://github.com/sdcTools/UserSupport/issues)
+[Report your issue now](https://github.com/sdcTools/UserSupport/issues/new)
