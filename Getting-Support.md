@@ -2,7 +2,7 @@
 
 You're issue may already be solved. Here are a few things to you can do to make sure your issue is unique.
 
-* [Search](https://github.com/sdcTools/UserSupport/Issues) to see if the issue has already been reported. 
+* [Search](https://github.com/sdcTools/UserSupport/issues) to see if the issue has already been reported. 
 You can add additional information to an existing report that may help to resolve the issue. 
     * [More information on searching issues] (https://help.github.com/articles/searching-issues)
 * Make sure you are using the latest version of our software as your issue may have already been resolved in a later update.
