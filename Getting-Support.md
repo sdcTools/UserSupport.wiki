@@ -19,27 +19,27 @@ Please label your issue, using one of the following labels:
 
 | Label name | :mag_right: sdcTools | Description |  
 | --- | :---: | --- |  
-| `mu-argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3Amu-argus) | mu-argus related |  
-| `sdcMicro` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3AsdcMicro) | sdcMicro related |  
-| `sdcMicroGUI` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3AsdcMicroGUI) | sdcMicroGUI related |  
-| `tau-argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3Atau-argus) | tau-argus related |  
-| `sdcTable` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3AsdcTable) | sdcTable related |  
+| `mu-argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Amu-argus) | mu-argus related |  
+| `sdcMicro` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcMicro) | sdcMicro related |  
+| `sdcMicroGUI` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcMicroGUI) | sdcMicroGUI related |  
+| `tau-argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Atau-argus) | tau-argus related |  
+| `sdcTable` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcTable) | sdcTable related |  
 
 You can add one or more of the following labels for further specification:  
 
 | Label name | :mag_right: sdcTools | Description |  
 | --- | :---: | --- |  
-| `enhancement` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) | Feature requests (wish list) |  
-| `bug` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3Abug) | Confirmed bugs or reports that are very likely to be bugs |  
-| `question` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion) | Questions more than bug reports or feature requests (e.g. how do I do X) |
+| `enhancement` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aenhancement) | Feature requests (wish list) |  
+| `bug` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Abug) | Confirmed bugs or reports that are very likely to be bugs |  
+| `question` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aquestion) | Questions more than bug reports or feature requests (e.g. how do I do X) |
 
 The sdcTools core team might add one or more of the following labels:
 
 | Label name | :mag_right: sdcTools | Description |  
 | --- | :---: | --- |  
-| `duplicate` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3Aduplicate) | Issues which are duplicates of other issues, i.e. they have been reported before |
-| `help-wanted` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp-wanted) | The sdcTools core team would appreciate help from the community in resolving these issues |
-| `invalid` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3Ainvalid) | Issues which aren't valid (e.g. user errors) |
-| `wontfix` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3Awontfix) | The sdcTools core team has decided not to fix these issues for now, either because they're working as intended or for some other reason |
+| `duplicate` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aduplicate) | Issues which are duplicates of other issues, i.e. they have been reported before |
+| `help-wanted` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Ahelp-wanted) | The sdcTools core team would appreciate help from the community in resolving these issues |
+| `invalid` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Ainvalid) | Issues which aren't valid (e.g. user errors) |
+| `wontfix` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Awontfix) | The sdcTools core team has decided not to fix these issues for now, either because they're working as intended or for some other reason |
 
 ## [Report your issue now](https://github.com/sdcTools/UserSupport/issues/new)
