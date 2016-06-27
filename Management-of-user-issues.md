@@ -1,1 +1,1 @@
-The UserSupport repository will show allisues related to the sdcTools organization. 
+The UserSupport repository will show all isues related to the sdcTools organization. 
