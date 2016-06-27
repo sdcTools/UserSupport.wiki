@@ -34,6 +34,8 @@ You can add one or more of the following labels for further specification:
 | `question` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aquestion) | Questions more than bug reports or feature requests (e.g. how do I do X) |
 | `feature` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Afeature) | Questions on existent features rather than requests for additional features (e.g. when do I do Y) |
 
+It is recommended to insert screenshots or (small) data files to clarify your issues. This can be done by dragging your picture file or data file and drop it at the right position in the text window.
+
 The sdcTools core team might add one or more of the following labels:
 
 | Label name | :mag_right: sdcTools | Description |  
