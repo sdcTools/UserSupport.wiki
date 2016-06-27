@@ -19,10 +19,10 @@ Please label your issue, using one of the following labels:
 
 | Label name | :mag_right: sdcTools | Description |  
 | --- | :---: | --- |  
-| `mu-Argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Amu-argus) | mu-Argus related |  
+| `mu-Argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Amu-Argus) | mu-Argus related |  
 | `sdcMicro` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcMicro) | sdcMicro related |  
 | `sdcMicroGUI` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcMicroGUI) | sdcMicroGUI related |  
-| `tau-Argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Atau-argus) | tau-Argus related |  
+| `tau-Argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Atau-Argus) | tau-Argus related |  
 | `sdcTable` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcTable) | sdcTable related |  
 
 You can add one or more of the following labels for further specification:  
