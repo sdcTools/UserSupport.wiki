@@ -19,10 +19,10 @@ Please label your issue, using one of the following labels:
 
 | Label name | :mag_right: sdcTools | Description |  
 | --- | :---: | --- |  
-| `mu-argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Amu-argus) | mu-argus related |  
+| `mu-Argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Amu-argus) | mu-Argus related |  
 | `sdcMicro` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcMicro) | sdcMicro related |  
 | `sdcMicroGUI` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcMicroGUI) | sdcMicroGUI related |  
-| `tau-argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Atau-argus) | tau-argus related |  
+| `tau-Argus` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Atau-argus) | tau-Argus related |  
 | `sdcTable` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcTable) | sdcTable related |  
 
 You can add one or more of the following labels for further specification:  
@@ -32,6 +32,7 @@ You can add one or more of the following labels for further specification:
 | `enhancement` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aenhancement) | Feature requests (wish list) |  
 | `bug` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Abug) | Confirmed bugs or reports that are very likely to be bugs |  
 | `question` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aquestion) | Questions more than bug reports or feature requests (e.g. how do I do X) |
+| `feature` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Afeature) | Feature questions on existing features rather than bug reports or feature requests (e.g. when do I do Y) |
 
 The sdcTools core team might add one or more of the following labels:
 
