@@ -47,7 +47,7 @@ The sdcTools core team might add one or more of the following labels:
 | `low-priority` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Alow-priority) | The sdcTools core team considers the issues of lower priority than other reported issues |
 | `medium-priority` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Amedium-priority) | The sdcTools core team considers the issues of medium importance compared to other reported issues |
 | `high-priority` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Ahigh-priority) | The sdcTools core team considers the issues of higher priority than other reported issues |
-| `needs-discussion` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aneeds-discussion) | The issues needs discussion among the members of the sdcTools core team |
+| `needs-discussion` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aneeds-discussion) | These issues need discussion among members of the sdcTools core team before it can be fixed|
 
 
 ## [Report your issue now](https://github.com/sdcTools/UserSupport/issues/new)
