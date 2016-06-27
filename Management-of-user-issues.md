@@ -1,5 +1,12 @@
 The UserSupport repository will show all user isues related to the sdcTools organization. These issues can be categorized by users and developers of the sdcTools team. Labels can always be changed afterwards, for instance in case an issue is fixed or a question is answered. Labels are divided in the following dimensions:
-* priority: low, medium, high
+
 * tool: mu-Argus, tau-Argus, sdcMicro, sdcTable
-* issue type: bug, question, new functionality
-* issue type: 
+* issue type: enhancement, bug feature, question
+* issue status: duplicate, help-wanted, invalid, wontfix, needs-discussion
+* priority: low, medium, high
+
+It should be noted that te issues can be submitted and answered by anyone who is a memeber of Github. No membership op the sdcTools organization or the UserSupport repository is needed. 
+
+For most issues, for instance for bug issues, the issue text should be supplied with some screen shots or other graphicals, and small data files, so that the issue can easily be reproduced by the sdcTools core team. Because the GitHub platform is complete open for anyone, it is obvious that no sensitive information should be contained in the issue text, graphicals, parameter values and data files.
+
+In case of lack of clarity of the issue text, or lack of clarity of the issue solution, the text should be edited instead of adding new text. That way the resulting question and answer should be concise and easily readable for any users        that might have the same issue.
