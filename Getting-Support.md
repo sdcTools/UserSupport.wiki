@@ -1,6 +1,6 @@
 # First Steps
 
-You're issue may already have been solved. Here are a few things you can do to make sure your issue is unique.
+Your issue may already have been solved. Here are a few things you can do to make sure your issue is unique.
 
 * [Search](https://github.com/sdcTools/UserSupport/issues) to see if the issue has already been reported. 
 You can add additional information to an existing report that may help to resolve the issue. 
