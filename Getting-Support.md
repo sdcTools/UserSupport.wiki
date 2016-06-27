@@ -31,7 +31,7 @@ You can add one or more of the following labels for further specification:
 | --- | :---: | --- |  
 | `enhancement` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aenhancement) | Feature requests (wish list) |  
 | `bug` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Abug) | Confirmed bugs or reports that are very likely to be bugs |  
-| `feature` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Afeature) | Questions or remarks on existent tool features and tool functionalities |
+| `feature` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Afeature) | Questions and remarks on the working of existing tool functionalities and tool features|
 | `question` | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aquestion) | Questions more than bug reports or feature requests (e.g. how do I do X) |
 
 It is recommended to insert screenshots or (small) data files to clarify your issues. This can be done by dragging your picture file or data file and drop it at the right position in the text window.
