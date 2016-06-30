@@ -1,4 +1,4 @@
-The UserSupport repository will show all user isues related to the sdcTools organization. These issues can be categorized by users and developers of the sdcTools team by applying certain predefined labels. These labels can always be changed afterwards, for instance in case a question is answered, a bug is fixed or an issue is closed. These labels are thef following, divided in four dimensions:
+The UserSupport repository will show all user isues related to the sdcTools organisation. These issues can be categorized by users and developers of the sdcTools team by applying certain predefined labels. These labels can always be changed afterwards, for instance in case a question is answered, a bug is fixed or an issue is closed. These labels are the following, divided in four dimensions:
 
 * indication of tool: mu-Argus, tau-Argus, sdcMicro, sdcTable
 * type of issue: enhancement, bug feature, question
