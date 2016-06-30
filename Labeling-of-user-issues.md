@@ -5,7 +5,7 @@ The UserSupport repository will show all user isues related to the sdcTools orga
 * status of issue: duplicate, help-wanted, invalid, wontfix, needs-discussion
 * indication of issue priority: low, medium, high
 
-The text of the issues can be submitted, read and answered by anyone who is a memeber of Github. That is, no membership op the sdcTools organization or the UserSupport repository is needed. 
+The text of the issues can be submitted, read and answered by anyone who is a member of Github. That is, no membership op the sdcTools organization or the UserSupport repository is needed. 
 
 For many issues, for instance for bug issues, the issue text can preferably be supplied with some screen shots or other graphicals, and small data files, so that the issue is clear and can easily be reproduced by the sdcTools core team. In this sense the GitHub platform is open for anyone. For this reason it is obvious that no sensitive information should be contained in the issue text, graphicals, parameter values and data files.
 
