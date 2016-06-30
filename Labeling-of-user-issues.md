@@ -13,4 +13,4 @@ In case of lack of clarity of the issue text, or lack of clarity of the issue so
 
 Members of the sdcTools core team are authorized to close issues. In that case the person who submitted the issue will be informated by e-mail according to his Github account. The closed issues are removed from the issue search lists on the Getting Support page of the UserSupport Wiki. Still the issue text will remain visible when searching the sdcTools repository. 
 
-Issues that are closed related to corrections of source code in one of the other repostitories can be linked to the respective code commit by including a reference to the issue number. 
+Issues that are closed related to corrections of source code in one of the repostitories can be linked to the respective code commit by including a reference by issue number. 
