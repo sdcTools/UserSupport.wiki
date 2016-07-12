@@ -11,6 +11,6 @@ For many issues, for instance for bug issues, the issue text can preferably be s
 
 In case of lack of clarity of the issue text, or lack of clarity of the issue solution, the text can be edited instead of repeatingly adding new text. That way the resulting questions and answers texts should be concise and easily readable for any users that might have the same issues.
 
-Members of the sdcTools core team are authorized to close issues. In that case the person who submitted the issue will be informated by e-mail according to his Github account. The closed issues are removed from the issue search lists on the Getting Support page of the UserSupport Wiki. Still the issue text will remain visible when searching the sdcTools repository. 
+Members of the sdcTools core team are authorized to close issues. In that case the person who submitted the issue will be informated by e-mail according to his Github account. The closed issues are removed from the issue search lists on the Getting Support page of the UserSupport Wiki. For a complete list of all open and closed issues click on [Search all issues](https://github.com/sdcTools/UserSupport/issues?q=). 
 
 Issues that are closed related to corrections of source code in one of the repostitories can be linked to the respective code commit by including a reference by issue number. 
