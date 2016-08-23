@@ -18,7 +18,7 @@ When reporting an issue, please provide the following information to get the iss
 Please label your issue, using one of the following labels:  
 
 | Label name | Description | :mag_right: sdcTools |  
-| --- | :---: | --- |  
+| --- | --- | :---: |  
 | `mu-Argus` | mu-Argus related | [search](https://github.com/issues?q=is%3Aissue+user%3AsdcTools+label%3Amu-Argus)|  
 | `sdcMicro` | sdcMicro related | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcMicro) |   
 | `sdcMicroGUI` | sdcMicroGUI related | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3AsdcMicroGUI) |   
@@ -28,7 +28,7 @@ Please label your issue, using one of the following labels:
 You can add one or more of the following labels for further specification:  
 
 | Label name | Description | :mag_right: sdcTools |   
-| --- | :---: | --- |  
+| --- | --- | :---: |  
 | `enhancement` | Feature requests (wish list) | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aenhancement) | 
 | `bug` |  Confirmed bugs or reports that are very likely to be bugs | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Abug) | 
 | `feature` | Questions and remarks on the working of existing tool functionalities and tool features | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Afeature) | 
@@ -39,7 +39,7 @@ It is recommended to insert screenshots or (small) data files to clarify your is
 The sdcTools core team might add one or more of the following labels:
 
 | Label name | Description | :mag_right: sdcTools |  
-| --- | :---: | --- |  
+| --- | --- | :---: |  
 | `duplicate` | Issues which are duplicates of other issues, i.e. they have been reported before | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Aduplicate) | 
 | `help-wanted` | The sdcTools core team would appreciate help from the community in resolving these issues | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Ahelp-wanted) | 
 | `invalid` | Issues which aren't valid (e.g. user errors) | [search](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3AsdcTools+label%3Ainvalid) |
