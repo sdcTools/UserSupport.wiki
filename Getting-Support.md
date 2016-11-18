@@ -31,6 +31,7 @@ You can add one or more of the following labels for further specification:
 | --- | --- | :---: |  
 | `enhancement` | Feature requests (wish list) | [search](https://github.com/issues?q=is%3Aissue+user%3AsdcTools+label%3Aenhancement) | 
 | `bug` |  Confirmed bugs or reports that are very likely to be bugs | [search](https://github.com/issues?q=is%3Aissue+user%3AsdcTools+label%3Abug) | 
+| `blocks-production` |  Bug that prevents production of statistics | [search](https://github.com/issues?q=is%3Aissue+user%3AsdcTools+label%3Ablocks-production) | 
 | `feature` | Questions and remarks on the working of existing tool functionalities and tool features | [search](https://github.com/issues?q=is%3Aissue+user%3AsdcTools+label%3Afeature) | 
 | `question` | Questions more than bug reports or feature requests (e.g. how do I do X) | [search](https://github.com/issues?q=is%3Aissue+user%3AsdcTools+label%3Aquestion) | 
 
