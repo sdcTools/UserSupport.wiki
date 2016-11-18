@@ -3,7 +3,7 @@ The UserSupport repository will show all user isues related to the sdcTools orga
 * indication of tool: mu-Argus, tau-Argus, sdcMicro, sdcTable
 * type of issue: enhancement, bug feature, question
 * status of issue: duplicate, help-wanted, invalid, wontfix, needs-discussion
-* indication of issue priority: low, medium, high
+* indication of issue priority: low, medium, high, blocks-production
 
 The text of the issues can be submitted, read and answered by anyone who is a member of Github. That is, no membership op the sdcTools organization or the UserSupport repository is needed. 
 
