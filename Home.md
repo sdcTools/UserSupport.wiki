@@ -2,6 +2,8 @@ Welcome to the UserSupport wiki!
 
 [Go get support](../wiki/Getting-Support)
 
+[FAQ](../wiki/FAQ)
+
 To find the latest versions of the supported software, go to:
 
 | Software | Collection of releases |    | Software | Collection of releases |
