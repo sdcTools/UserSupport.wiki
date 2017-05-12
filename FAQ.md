@@ -9,8 +9,10 @@ At least version `0.22.4` of **sdcTable** is required. Function `createArgusInpu
 
 ## How should the paths look like in tauArgus?
 
-## How to make a proper Bugreport (where? what is expected and what will help developers?)
+## How to make a proper Bugreport?
    - where to file?
    - what is expected? (e.g a minimal reproducable example)
    - valid title
    - used software packages and versions...
+
+### How can I contribute?
