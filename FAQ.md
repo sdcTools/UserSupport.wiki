@@ -15,4 +15,4 @@ At least version `0.22.4` of **sdcTable** is required. Function `createArgusInpu
    - valid title
    - used software packages and versions...
 
-### How can I contribute?
+## How can I contribute?
