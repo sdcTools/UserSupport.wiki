@@ -9,7 +9,7 @@ If you use version `4.1.0` (or higher) of **tauArgus** you can call **tauArgus**
     data _NULL_;  
         path = "cd &path_tau_exe.";  
         argus = " ""&path_java_exe.java.exe"" -jar
-                ""&path_tau_exe.TauArgus.jar""  
+                ""&path_tau_exe.TauArgus.exe""  
                 ""&path_arb..arb""    
                 ""&path_tauargus_log..txt"" ";  
         call system (path);    
