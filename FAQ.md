@@ -53,16 +53,16 @@ Be aware that in this case the **tau-Argus**-window might close without an error
 
 ## How to make a proper Bugreport?
 
-Report any issues on the [issues](../../issues) page.
+Report any issues on the [issues](../issues) page.
 
 Please specify which version of which tool you have been using.
 
-Please add a minimal example that reproduces your bug. If you add data, please note that the [issues](../../issues) page is public, i.e. everybody can see the data... 
+Please add a minimal example that reproduces your bug. If you add data, please note that the [issues](../issues) page is public, i.e. everybody can see the data... 
 
 ## How can I contribute?
 
 There are several ways to contribute to the development of the SDC tools:
-* File issues on [issues](../../issues) with bug-reports, feature requests, usage questions, ...
+* File issues on [issues](../issues) with bug-reports, feature requests, usage questions, ...
 * Contact the developers of the specific tool if you want to contribute to source-code development
 * See [https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
 
