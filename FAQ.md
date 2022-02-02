@@ -1,6 +1,6 @@
 ## Supported OSs?
 
-Mu- and tau-Argus are developed on a Windows machine. With each release a Windows 32 bit version is provided in binary format. At the moment, we do not have enough Linux expertise in our team to compile Linux binaries.
+Mu- and tau-Argus are developed on a Windows machine. With each release a Windows version is provided in binary format. At the moment, we do not have enough Linux expertise in our team to compile Linux binaries.
 
 sdcMicro and sdcTable are R-packages and thus can be used under any OS that supports R.
 
