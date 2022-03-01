@@ -30,6 +30,8 @@ The four arguments of `%call_tauargus()` are just examples and have to be adapte
 
 ## How can I call tau-Argus from R?
 
+### With **sdcTable** package
+
 At least version `0.22.4` of **sdcTable** is required. Function `createArgusInput()` allows to create batch-files suitable as input for tauArgus while `runArgusBatchFile()` can be used to run a batch-file directly from **R**. For detailed instructions, have a look at the corresponding help-pages in **sdcTable**.
 
 ## How should the paths look like in tau-Argus?
