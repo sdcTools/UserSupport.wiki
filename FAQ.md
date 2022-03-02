@@ -34,6 +34,44 @@ The four arguments of `%call_tauargus()` are just examples and have to be adapte
 
 At least version `0.22.4` of **sdcTable** is required. Function `createArgusInput()` allows to create batch-files suitable as input for tauArgus while `runArgusBatchFile()` can be used to run a batch-file directly from **R**. For detailed instructions, have a look at the corresponding help-pages in **sdcTable**.
 
+### With **rtauargus** package
+
+The **rtauargus** package's purpose is to interface `R` and `tau-Argus`. To run `tau-Argus`, you have to follow three steps :
+
+1. prepare data and metadata files :
+
+>With microdata, you can use the `micro_asc_rda()` function which will build `.asc` and `.rda` files required by `tau-Argus`. In the future version, with tabular data, you will be able to use the `tab_rda()` function which will build `.tab` and `.rda` files required by `tau-Argus`.
+
+2. build a batch file :
+
+>With microdata, you can use the `micro_arb()` function which will build a `.arb` file, so a batch file required by `tau-Argus`. In the future version, with tabular data, you will be able to use the `tab_arb()` function which will build the `.arb` file adapted for tabular data and required by `tau-Argus`.
+
+3. run a `tau-Argus` batch file from `R` :
+
+>The `run_arb()` function let you run a `tau-Argus` batch file from `R`, built at the previous step.
+
+###	With your own script
+
+The minimal code to call `tau-Argus` from `R` is the following
+
+```r
+tauargus_exe <- "complete_path_to_tauargus_software/TauArgus.exe"
+arb_filename <- "complete_path_to_your_batch_file/batch_file.arb"
+
+arb_full <- normalizePath(arb_filename)
+tau_full <- normalizePath(tauargus_exe)
+
+command <- paste0(
+  '"',
+  tau_full,
+  '" "',
+  arb_full,
+  '"'
+)
+
+system(command)
+```
+
 ## How should the paths look like in tau-Argus?
 
 Paths used by tau-Argus should not contain non-standard ASCII characters. I.e., accented characters or greek symbols are not allowed.
