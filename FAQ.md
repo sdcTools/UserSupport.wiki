@@ -52,7 +52,7 @@ The **rtauargus** package's purpose is to interface `R` and `tau-Argus`. To run 
 
 ###	With your own script
 
-The minimal code to call `tau-Argus` from `R` is the following
+The minimal code to call `tau-Argus` from `R` is the following :
 
 ```r
 tauargus_exe <- "complete_path_to_tauargus_software/TauArgus.exe"
