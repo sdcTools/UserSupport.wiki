@@ -15,6 +15,10 @@ When reporting an issue, please provide the following information to get the iss
 * Version of SDC tool used
 * Other software installed
 
+* A minimal example / instructions how to reproduce the issue
+
+**NOTE: be sure _not_ to mention /use unprotected real data in your issue / example!**
+
 Please label your issue, using one of the following labels:  
 
 | Label name | Description | :mag_right: sdcTools |  
